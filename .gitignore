@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.env
+data/raw/
+data/processed/
+chroma_db/
+*.pyc
+.ipynb_checkpoints/
+ 
+
