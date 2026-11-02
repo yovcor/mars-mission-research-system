@@ -3,6 +3,8 @@ __pycache__/
 .env
 data/raw/
 data/processed/
+data/rejected/
+data/sources_backup.csv.
 chroma_db/
 *.pyc
 .ipynb_checkpoints/

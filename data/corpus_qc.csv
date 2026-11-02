@@ -1,0 +1,168 @@
+id,topic,title,year,pages,avg_chars,empty_share,flag
+20250006168,radiation,Moon 2 Mars Space Radiation Protection “Buying Down” Risks to Crew,2025,11,3610,0.0,ok
+20220012971,radiation,Enabling Innovative Research on the International Space Station to Sol,2022,13,6404,0.0,ok
+20230001974,radiation,Risk Trade-Space Analysis for Safe Human Expeditions to Mars,2023,11,3786,0.0,ok
+20260009740,radiation,Solar Energetic Particle Models: Current Status and Path Forward for M,2026,12,448,0.0,ok
+19980024372,radiation,Operational Aspects of Space Radiation,1997,8,1636,0.0,ok
+20210023466,radiation,Space Radiation Technologies for Human Missions beyond Low-Earth-Orbit,2021,13,700,0.15,ok
+20070031964,radiation,Nuclear Thermal Propulsion Mars Mission Systems Analysis and Requireme,2007,11,2530,0.0,ok
+20080013522,radiation,Mars Radiation Risk Assessment and Shielding Design for Long-term Expo,2007,9,4124,0.0,ok
+20050180620,radiation,Revolutionary Concepts of Radiation Shielding for Human Exploration of,2005,110,2081,0.05,ok
+20100033531,radiation,Human Health and Performance Aspects of the Mars Design Reference Miss,2000,21,349,0.1,ok
+20140002978,radiation,Photonics on the Mission to Mars,2013,13,3843,0.0,ok
+20200003010,radiation,Maintaining Human Health for Humans-Mars,2018,18,4577,0.0,ok
+20070032045,radiation,"High-Performance, Radiation-Hardened Electronics for Space Environment",2007,58,927,0.07,ok
+19870008343,radiation,Manned Mars mission radiation environment and radiobiology,1986,8,1578,0.25,ok
+19990025826,radiation,Crew Health and Performance on Mars,1998,8,1326,0.12,ok
+20000012695,radiation,Workshop on Mars 2001: Integrated Science in Preparation for Sample Re,1999,144,3720,0.06,ok
+20205008238,radiation,Preparing for Human Missions to Mars:  The role of ISS and Artemis as ,2020,5,4299,0.0,ok
+20260001140,radiation,Technology Development for Human Exploration of Mars,2009,8,3556,0.0,ok
+20200011531,radiation,Mars Exploration Analogs for Human Performance: Linking Ground Analogs,2020,2,1750,0.0,very_short
+20230009095,life_support,Environmental Control and Life Support (ECLS) System Options for Mars ,2023,30,366,0.23,ok
+20230008504,life_support,NASA Environmental Control and Life Support Technology Development for,2023,15,4835,0.0,ok
+20210016776,life_support,NASA Environmental Control and Life Support Technology Development for,2021,13,661,0.08,ok
+19870008355,life_support,A physicochemical environmental control/life support system for the Ma,1986,10,1781,0.2,ok
+20160014540,life_support,How Do Lessons Learned on the International Space Station (ISS) Help P,2016,14,4086,0.0,ok
+20200002332,life_support,Gateway Lunar Habitat Modules as the Basis for a Modular Mars Transit ,2020,12,2452,0.0,ok
+20230000658,life_support,Benefits of Trash-to-Gas Versus Jettison of Waste Via Trash-Lock for M,2023,15,4128,0.0,ok
+20220006727,life_support,Regenerative Life Support Systems for Exploration Habitats: Unique Cap,2022,12,3146,0.0,ok
+20120014545,life_support,National Aeronautics and Space Administration (NASA) Environmental Con,2012,22,2006,0.09,ok
+20250005260,life_support,Additive Manufacturing Enabled Biofilm Prevention (AMEBoP) in Wastewat,2025,15,3175,0.0,ok
+20260005485,life_support,Integration of an Aeration Module into Heritage Water Recovery Systems,2026,40,563,0.15,ok
+20260005378,life_support,Mass Economy Evaluation for Integrated ECLSS and Propulsion Architectu,2026,20,860,0.1,ok
+20200005035,edl,"Human Mars Entry, Descent & Landing Architecture Study (EDLAS): Phase ",2018,16,719,0.0,ok
+20180006608,edl,"Human Mars Entry, Descent and Landing Architecture Study: Rigid Decele",2018,18,3478,0.0,ok
+20190033960,edl,"Human Mars Entry, Descent and Landing Architecture Study: Deployable D",2019,16,3547,0.0,ok
+20180006829,edl,"Human Mars Entry, Descent and Landing Architecture Study (EDLAS): Rigi",2018,17,585,0.06,ok
+20100030602,edl,"Entry, Descent and Landing Systems Analysis: Exploration Class Simulat",2010,13,3304,0.0,ok
+20120014589,edl,"Supersonic Retropropulsion Technology Development in NASA's Entry, Des",2012,8,3753,0.0,ok
+20250011098,edl,Medium-Scale Mars Cargo Delivery Leveraging Hypersonic Inflatable Aero,2026,19,2286,0.16,ok
+20160012009,edl,Performance Efficient Launch Vehicle Recovery and Reuse,2016,15,2954,0.0,ok
+20220004673,propulsion,1.9 MWe Nuclear Electric Propulsion-Chemical Propulsion Piloted Mars O,2022,9,4279,0.0,ok
+20170001462,propulsion,Low-Enriched Uranium Nuclear Thermal Propulsion Systems,2017,7,2642,0.0,ok
+20260003940,propulsion,Thermal Considerations for 2039 Opposition Class Nuclear Electric Prop,2026,56,2210,0.0,ok
+20210017941,propulsion,Applications of Nuclear Thermal Propulsion Systems for Deep Space Scie,2021,9,2633,0.0,ok
+20140008742,propulsion,Nuclear Cryogenic Propulsion Stage Conceptual Design and Mission Analy,2014,2,3929,0.0,very_short
+19920001872,propulsion,Nuclear thermal propulsion workshop overview,1991,16,1638,0.0,ok
+19910018902,propulsion,Nuclear thermal propulsion,1991,20,376,0.15,ok
+20150006874,propulsion,NASA's Nuclear Thermal Propulsion Project,2015,19,558,0.0,ok
+20230003170,propulsion,Ground Test Technology Demonstration for Nuclear Thermal Propulsion En,2023,8,3441,0.0,ok
+20140009587,propulsion,"A One-year, Short-Stay Crewed Mars Mission Using Bimodal Nuclear Therm",2013,22,2269,0.09,ok
+20230012662,propulsion,Characterization of in-Space Propulsion Trade Space to Support Initial,2023,10,4605,0.0,ok
+20170012321,propulsion,Revisiting Nuclear Thermal Propulsion for Human Mars Exploration ,2017,2,3730,0.0,very_short
+20190032556,propulsion,Versatile Nuclear Thermal Propulsion (NTP),2019,16,663,0.06,ok
+20230013241,propulsion,Parametric Modeling of NTP Engine Performance for a Crewed Mars Missio,2023,12,2552,0.0,ok
+20030014643,propulsion,Vehicle and Mission Design Options for the Human Exploration of Mars/P,2002,54,2400,0.04,ok
+20140011271,propulsion,Integrated System Modeling for Nuclear Thermal Propulsion (NTP),2014,15,2882,0.0,ok
+19930017734,propulsion,Mission design considerations for nuclear risk mitigation,1993,5,1623,0.0,ok
+20180002033,propulsion,Study of a Tricarbide Grooved Ring Fuel Element for Nuclear Thermal Pr,2018,10,3290,0.0,ok
+20205006930,isru,In-Situ Resource Utilization Options for the Moon and Mars,2020,21,680,0.19,ok
+20160005057,isru,Mars Atmospheric In Situ Resource Utilization Projects at the Kennedy ,2016,29,480,0.0,ok
+20180000407,isru,Overview of NASA Technology Development for In-Situ Resource Utilizati,2017,10,4741,0.0,ok
+19980210630,isru,In Situ Resource Utilization (ISRU II) Technical Interchange Meeting,1997,10,866,0.2,ok
+19990042245,isru,In Situ Resource Utilization (ISRU 3) Technical Interchange Meeting: A,1999,50,2392,0.16,ok
+20170001808,isru,Atmospheric Capture On Mars (and Processing),2017,45,899,0.04,ok
+20050215331,isru,In Situ Resource Utilization (ISRU) Experiments for Mars Exploration,2005,13,2002,0.0,ok
+20190029199,isru,Current NASA In-Situ Resource Utilization (ISRU) Strategic Vision,2019,20,494,0.4,ok
+20170001458,isru,Oxygen Extraction from Minerals,2017,37,594,0.19,ok
+20160004210,isru,Liquefaction and Storage of In-Situ Oxygen on the Surface of Mars,2016,9,3162,0.0,ok
+20170009588,isru,Testing and Modeling of the Mars Atmospheric Processing Module,2017,18,510,0.06,ok
+19970026756,isru,In Situ Resource Utilization (ISRU) Technical Interchange Meeting,1997,44,2452,0.0,ok
+20170005179,isru,An ISRU Propellant Production System to Fully Fuel a Mars Ascent Vehic,2017,23,735,0.04,ok
+19950006409,isru,Project Genesis: Mars in situ propellant technology demonstrator missi,1994,250,1116,0.1,ok
+20170002795,isru,Mars Molniya Orbit Atmospheric Resource Mining,2017,106,2067,0.0,ok
+20100021362,isru,Integration of In-Situ Resource Utilization Into Lunar/Mars Exploratio,2010,22,1053,0.09,ok
+20140009199,isru,Atmospheric Processing Module for Mars Propellant Production,2014,46,499,0.17,ok
+20210010469,isru,Martian Moons and Space Transportation Using Chemical and Electric Pro,2021,22,1224,0.05,ok
+19990080086,isru,Human Mars Mission: Transportation Assessment,1998,13,3111,0.0,ok
+20150016079,isru,"Mars 2024/2026 Pathfinder Mission: Mars Architectures, Systems, and Te",2015,6,1926,0.0,ok
+20230002457,human_health,The Effects of Space Flight and Microgravity Exposure on Female Astron,2023,18,394,0.17,ok
+20230002033,human_health,NASA’s Moon to Mars (M2M) Transit Habitat (TH) Refinement Point of Dep,2023,13,544,0.15,ok
+20220014975,human_health,NASA’s Moon to Mars (M2M) Transit Habitat Refinement Point of Departur,2023,18,4780,0.0,ok
+20160012339,human_health,Human Research Program Advanced Exercise Concepts (AEC) Overview,2015,15,456,0.2,ok
+20220004017,human_health,Evidence Report: Risk of Injury and Compromised Performance due to EVA,2022,66,2966,0.03,ok
+20260009776,human_health,The Lifetime Surveillance of Astronaut Health Newsletter,2026,18,1649,0.0,ok
+20100033409,human_health,ISS Utilization and Countermeasure Validation: Implementing the Critic,2000,7,3907,0.0,ok
+20190001169,human_health,Variable Vector Countermeasure Suit (V2Suit) for Space Habitation and ,2014,126,1967,0.0,ok
+20240004905,human_health,ISS Technology Demonstrations for Future Spaceflight Medical Systems,2024,2,3069,0.0,very_short
+20230001097,human_health,Evaluation of Aerobic Standards for Lunar Surface Extravehicular Activ,2023,14,354,0.14,ok
+20050215300,human_health,The 2004 NASA Faculty Fellowship Program Research Reports,2005,360,1861,0.01,ok
+20150002716,human_health,Probabilistic Risk Assessment for Astronaut Post Flight Bone Fracture,2015,12,551,0.08,ok
+20090012109,architecture,Human Exploration of Mars Design Reference Architecture 5.0,2009,31,931,0.0,ok
+20090010571,architecture,Mars Design Reference Architecture 5.0 Study: Executive Summary,2008,47,1013,0.02,ok
+20100021174,architecture,Astrobiology and the Human Exploration of Mars,2010,2,4719,0.0,very_short
+20190001229,architecture,Update to Mars Ascent Vehicle Design for Human Exploration,2019,15,3142,0.0,ok
+20120008182,architecture,NASA Human Spaceflight Architecture Team: Lunar Surface Exploration St,2012,15,2715,0.0,ok
+20110005558,architecture,A Phobos-Deimos Mission as an Element of the NASA Mars Design Referenc,2011,24,890,0.04,ok
+20180006394,architecture,Payload Sensitivities for Human Mars Exploration Transportation System,2018,4,1960,0.0,ok
+20160006315,architecture,Comparison of Human Exploration Architecture and Campaign Approaches,2015,22,3345,0.0,ok
+20140003958,architecture,Exploration Space Suit Architecture and Destination Environmental-Base,2013,26,4380,0.0,ok
+20240008692,architecture,Mission Planning and Trajectory Design of Roundtrip Mars Transfers,2024,11,2955,0.0,ok
+20120012929,architecture,Power Requirements for The NASA Mars Design Reference Architecture (DR,2009,12,2950,0.0,ok
+20100015641,architecture,"Exploration Roadmap Working Group (ERWG) Data Collection, NASA's Input",2010,56,748,0.07,ok
+20160007716,architecture,The Exploration of Mars Launch and Assembly Simulation,2016,12,3308,0.08,ok
+20150001240,architecture,Trades Between Opposition and Conjunction Class Trajectories for Early,2014,17,3285,0.0,ok
+20120008628,architecture,Design and Parametric Sizing of Deep Space Habitats Supporting NASA'S ,2012,8,2794,0.0,ok
+20100017229,architecture,Analysis of Shroud Options in Support of the Human Exploration of Mars,2010,26,1741,0.04,ok
+20120008749,architecture,NASA Human Spaceflight Architecture Team Lunar Destination Activities,2012,45,1309,0.02,ok
+20070022759,architecture,Reducing the Risk of Human Missions to Mars Through Testing,2007,54,1559,0.06,ok
+20210021308,surface_systems,Notional Habitat Science Outfitting for a Lunar Surface Habitat or Mar,2021,17,2859,0.0,ok
+20170009183,surface_systems,Human and Robotic Exploration Missions to Phobos Prior to Crewed Mars ,2016,12,3676,0.0,ok
+19990025822,surface_systems,HEDS-UP Mars Exploration Forum,1998,252,1823,0.06,ok
+20220000524,surface_systems,Moon to Mars (M2M) Habitation Considerations: A Snap Shot As of Januar,2022,53,1771,0.0,ok
+20220014734,surface_systems,An Analysis of Exploration Capability Gaps for Future Habitation Syste,2023,19,4624,0.0,ok
+20230002896,surface_systems,NASA Lunar Surface Operations & Power Grid,2023,31,581,0.19,ok
+20230013972,surface_systems,A Crew and Logistics Lander for the Common Habitat Architecture,2024,20,3266,0.0,ok
+20160006311,surface_systems,Evolvable Mars Campaign Long Duration Habitation Strategies: Architect,2015,12,3547,0.0,ok
+20230007483,surface_systems,Development of an Adaptive Droop Control Method for Interconnected Lun,2023,7,4307,0.0,ok
+20230004014,surface_systems,NASA's Habitation Development Status: Current Concepts and ISRU Opport,2023,3,3115,0.0,very_short
+20110000847,surface_systems,A Review of Antenna Technologies for Future NASA Exploration Missions,2006,33,761,0.18,ok
+20060051746,surface_systems,Antenna Technologies for Future NASA Exploration Missions,2006,41,469,0.22,ok
+20150009466,surface_systems,Mars Conjunction Crewed Missions With a Reusable Hybrid Architecture,2015,14,3139,0.07,ok
+20210023739,surface_systems,Long  -Term Architecture Development For The Moon And M,2021,19,3781,0.0,ok
+20180007878,surface_systems,Payload Utilization in NASA's Space Launch System,2018,9,2989,0.0,ok
+20230009412,surface_systems,Move That Goo!,2023,22,1646,0.09,ok
+19990026739,surface_systems,Workshop on Using In Situ Resources for Construction of Planetary Outp,1998,65,3031,0.06,ok
+20220007350,surface_systems,"Overview of NASA ISRU Plans, Priorites, and Activities",2022,3,2892,0.0,very_short
+20230009958,edl,New Retropropulsion Concept with NTAC Power for Mars Entry,2023,24,2001,0.0,ok
+20210024531,edl,OVERFLOW Analysis of Supersonic Retropropulsion Testing on a Blunt Mar,2022,18,2785,0.0,ok
+20200002590,edl,Scaling and Similitude in Single Nozzle Supersonic Retropropulsion Aer,2020,23,3207,0.0,ok
+20210024958,edl,Application of a Detached Eddy Simulation Approach with Finite-Rate Ch,2022,24,2761,0.0,ok
+20200002811,edl,Computational Investigation of Powered Descent for Human-Scale Mars La,2020,14,2642,0.0,ok
+20120009907,edl,"Entry, Descent, and Landing for Human Mars Missions",2012,8,3081,0.0,ok
+20230013067,edl,FY23 Descent Systems Study Annual Review ,2023,16,970,0.0,ok
+20160002932,edl,An Efficient Approach for Mars Sample Return Using Emerging Commercial,2016,20,2897,0.0,ok
+20205006821,edl,"Entry, Descent and Landing Panel for the Humans to Mars Summit 2020",2020,7,993,0.14,ok
+20250004252,radiation,Health Impacts of Radiation in Space and Countermeasures,2025,35,4014,0.0,ok
+20210009779,radiation,Comparison of Health and Performance Risk for Accelerated Mars Mission,2021,28,1692,0.0,ok
+20170004360,radiation,Radiation Information for Designing and Interpreting Biological Experi,2017,26,1738,0.0,ok
+20010056494,radiation,Workshop on Science and the Human Exploration of Mars,2001,196,852,0.37,ok
+20260005661,life_support,Minimum-Mass ECLSS Architecture Depends on Delivered Food Water Conten,2026,28,677,0.14,ok
+20230010384,life_support,NextSTEP Appendix A Modular ECLSS Effort Lessons Learned,2023,15,3248,0.0,ok
+20210021997,life_support,Novel Ways to use the International Spacer Station as an Exploration A,2021,13,2574,0.0,ok
+20140013280,life_support,The Utilization of Urine Processing for the Advancement of Life Suppor,2014,18,360,0.11,ok
+20100033195,life_support,Sabatier Carbon Dioxide Reduction Assembly Development for Closed Loop,2004,13,976,0.0,ok
+20100024395,life_support,Exploration Life Support Critical Questions for Future Human Space Mis,2010,9,4506,0.0,ok
+20205010626,edl,"New Developments in Retropropulsion Testing for Mars Entry, Descent an",2020,23,522,0.0,ok
+20220009255,edl,"Development Status of Powered Descent for High-Mass Mars Entry, Descen",2022,9,979,0.0,ok
+20110012453,edl,"Overview of the NASA Entry, Descent and Landing Systems Analysis Explo",2011,8,4076,0.0,ok
+20110007018,edl,"Entry, Descent and Landing Systems Analysis Study: Phase 2 Report on E",2011,53,2311,0.0,ok
+20090020432,edl,Test Plan for the Technology Maturation of Supersonic Inflatable Aerod,2009,13,2661,0.0,ok
+20210010285,propulsion,Moderator Considerations for Space Nuclear Power and Propulsion System,2021,6,3243,0.17,ok
+20160014801,propulsion,Conventional and Bimodal Nuclear Thermal Rocket (NTR) Artificial Gravi,2016,46,2493,0.04,ok
+20210026680,propulsion,Overview of High Temperature Material Needs for Space Nuclear Propulsi,2022,31,1086,0.13,ok
+19910015930,isru,A figure-of-merit approach to extraterrestrial resource utilization,1990,17,2134,0.06,ok
+20230018535,isru,Assessment of a Surface Water Transportation System for ISRU Operation,2024,18,362,0.39,ok
+20210009739,human_health,Behavioral Health Factors in Long Duration Space Flight: Lessons Learn,2021,11,3350,0.0,ok
+20160014500,human_health,Architectural and Behavioral Systems Design Methodology and Analysis f,2016,11,585,0.09,ok
+20240005357,human_health,Behavioral Makers to Assess During Selection for Active and Non-Active,2024,10,338,0.1,ok
+20170005421,human_health,Behavioral Health and Performance Laboratory Standard Measures (BHP-SM,2017,3,2442,0.0,very_short
+20220007465,human_health,Risk of Performance and Behavioral Health Decrements Due to Inadequate,2022,117,3119,0.0,ok
+20220014379,human_health,Extended Duration: The SIRIUS 21 Crew Perspective,2023,2,1952,0.0,very_short
+20070028552,human_health,Artificial Gravity: Will it Preserve Bone Health on Long-Duration Miss,2005,14,1822,0.0,ok
+20110010859,human_health,Human Performance in Space,2010,35,2413,0.09,ok
+20205004517,architecture,"Human Landing System Storable Propellant Architecture: Mission Design,",2020,20,2154,0.0,ok
+20150003489,architecture,Mars Soil-Based Resource Processing and Planetary Protection,2015,2,5376,0.0,very_short
+20120003776,architecture,Nuclear Thermal Propulsion (NTP): A Proven Growth Technology for Human,2012,20,3576,0.0,ok
+SP-2009-566,architecture,Human Exploration of Mars Design Reference Architecture 5.0 (NASA/SP-2,2009,100,3738,0.05,ok
+SP-2009-566-ADD,architecture,"Human Exploration of Mars Design Reference Architecture 5.0, Addendum ",2009,406,3616,0.0,very_long
