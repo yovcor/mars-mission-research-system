@@ -1,0 +1,75 @@
+{
+ "n_answerable": 39,
+ "n_out_of_scope": 10,
+ "doc_hit@1": 0.718,
+ "doc_hit@3": 0.872,
+ "doc_hit@5": 0.897,
+ "doc_hit@10": 0.949,
+ "page_hit@1 (single_fact)": 0.788,
+ "page_hit@3 (single_fact)": 0.939,
+ "page_hit@5 (single_fact)": 0.939,
+ "page_hit@10 (single_fact)": 1.0,
+ "MRR (doc)": 0.8,
+ "doc_hit@5 [broad]": 0.5,
+ "doc_hit@5 [single_fact]": 0.97,
+ "doc_hit@5 [topic=architecture] (n=5)": 0.8,
+ "doc_hit@5 [topic=edl] (n=4)": 1.0,
+ "doc_hit@5 [topic=human_health] (n=6)": 0.833,
+ "doc_hit@5 [topic=isru] (n=5)": 1.0,
+ "doc_hit@5 [topic=life_support] (n=4)": 1.0,
+ "doc_hit@5 [topic=propulsion] (n=5)": 0.6,
+ "doc_hit@5 [topic=radiation] (n=5)": 1.0,
+ "doc_hit@5 [topic=surface_systems] (n=5)": 1.0,
+ "latency_median_s": 22.353,
+ "latency_max_s": 291.071,
+ "gate_table": [
+  {
+   "threshold": 0.5,
+   "out_of_scope_declined": 0.3,
+   "answerable_wrongly_declined": 0.0
+  },
+  {
+   "threshold": 0.55,
+   "out_of_scope_declined": 0.3,
+   "answerable_wrongly_declined": 0.0
+  },
+  {
+   "threshold": 0.6,
+   "out_of_scope_declined": 0.3,
+   "answerable_wrongly_declined": 0.0
+  },
+  {
+   "threshold": 0.65,
+   "out_of_scope_declined": 0.3,
+   "answerable_wrongly_declined": 0.0
+  },
+  {
+   "threshold": 0.7,
+   "out_of_scope_declined": 0.4,
+   "answerable_wrongly_declined": 0.0
+  },
+  {
+   "threshold": 0.75,
+   "out_of_scope_declined": 0.5,
+   "answerable_wrongly_declined": 0.0
+  },
+  {
+   "threshold": 0.8,
+   "out_of_scope_declined": 0.5,
+   "answerable_wrongly_declined": 0.0
+  }
+ ],
+ "best_gate": {
+  "threshold": 0.951,
+  "oos_declined": 0.7,
+  "answerable_wrongly_declined": 0.05
+ },
+ "config": {
+  "retriever": "hybrid_rerank",
+  "chunks": "data/processed/chunks_400.jsonl",
+  "model": "BAAI/bge-small-en-v1.5",
+  "k": 10,
+  "split": "dev",
+  "n_questions": 49
+ }
+}

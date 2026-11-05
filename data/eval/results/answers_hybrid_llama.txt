@@ -1,0 +1,461 @@
+=== Q002 [broad] declined=False expected_decline=False context_has_gold=True gate_sim=0.8709 generate=115.08s
+Q:   How do conjunction-class and opposition-class Mars missions differ?
+REF: Conjunction-class missions last about three years in total with roughly 300 to 500 sols on the Martian surface. Opposition-class missions last about two years with only about 10 to 50 sols on the surface. One architecture study limits conjunction-class round trips to 1,100 days and notes that an opposition-class mission is not viable with solar electric/chemical propulsion.
+ANS: Conjunction-class missions have minimal total energy requirements and extended mission durations, typically on the order of 1000 days [1]. They benefit from planetary alignment for both the departure and return legs of the mission, minimizing total ΔV requirements. In contrast, opposition-class missions require larger total energy requirements and have lower total crewed mission durations, potentially reducing risk and overall systems performance requirements [2][3]. They offer the potential for much shorter mission durations, potentially shaving a year or more from the duration that crew are away from Earth, relative to conjunction-class missions [4].
+CITED:
+  [1] 20150001240 pp.3-3 | Trades Between Opposition and Conjunction Class Trajectories for Early
+  [2] 20150001240 pp.1-1 | Trades Between Opposition and Conjunction Class Trajectories for Early
+  [3] 20150001240 pp.3-3 | Trades Between Opposition and Conjunction Class Trajectories for Early
+  [4] 20210023739 pp.8-8 | Long  -Term Architecture Development For The Moon And M
+CONTEXT DOCS: [1] 20150001240 pp.3-3; [2] 20150001240 pp.1-1; [3] 20150001240 pp.3-3; [4] 20210023739 pp.8-8
+
+=== Q003 [broad] declined=False expected_decline=False context_has_gold=False gate_sim=0.8452 generate=88.76s
+Q:   What entry, descent and landing technologies are being studied for landing large payloads on Mars, and what challenges do they face?
+REF: Candidates include supersonic inflatable aerodynamic decelerators (including HIAD-based lander concepts), which add drag at high Mach numbers to slow the aeroshell to subsonic speed but are not yet mature for near-term use, and supersonic retropropulsion with liquid oxygen/methane exhaust. Challenges include uncertainty in scaling wind-tunnel data (mostly air on air) to Mars CO2 conditions with methane/oxygen plumes, and little precedent for mass models of exploration-class vehicle sizes and technologies.
+ANS: According to the passages, the following entry, descent, and landing technologies are being studied for landing large payloads on Mars:
+
+* Hypersonic Inflatable Aerodynamic Decelerator (HIAD) [3]
+* Retropropulsion [3]
+* Rigid aeroshells, including the "ellipsled" entry system [4]
+* Inflatable decelerators [2]
+* Supersonic retropropulsion (SRP) [1]
+
+These technologies face challenges such as technology development, mass, and complexity. For example, HIADs are about 20% less massive than rigid vehicles, but both have their technology development challenges [1].
+CITED:
+  [1] 20120009907 pp.1-1 | Entry, Descent, and Landing for Human Mars Missions
+  [2] 20110007018 pp.12-12 | Entry, Descent and Landing Systems Analysis Study: Phase 2 Report on E
+  [3] 20205006821 pp.5-6 | Entry, Descent and Landing Panel for the Humans to Mars Summit 2020
+  [4] 20260001140 pp.2-2 | Technology Development for Human Exploration of Mars
+CONTEXT DOCS: [1] 20120009907 pp.1-1; [2] 20110007018 pp.12-12; [3] 20205006821 pp.5-6; [4] 20260001140 pp.2-2
+
+=== Q004 [broad] declined=False expected_decline=False context_has_gold=False gate_sim=0.8372 generate=80.1s
+Q:   What are the main health and performance risks for astronauts on long-duration missions identified in NASA's risk roadmap?
+REF: Risks include loss of skeletal muscle mass, strength and endurance; cardiovascular risks such as serious cardiac dysrhythmias, impaired response to orthostatic stress and diminished cardiac function; renal stone formation; human performance failure from poor psychosocial adaptation, sleep and circadian rhythm problems, or neurobehavioral dysfunction; infections and altered host-microbial interactions; and carcinogenesis caused by immune system changes.
+ANS: According to [4], the NASA Human System Risk Board (HSRB) and the Human Research Program (HRP) have identified five hazard categories associated with spaceflight, which include:
+
+* Altered Gravity Fields
+* Distance From Earth
+* Radiation
+* Isolation and Confinement
+* Hostile/Closed Environments
+
+Within these categories, the assessment in [4] focuses on risks associated with radiation, altered gravity, and distance from Earth, and their integration.
+CITED:
+  [4] 20230001974 pp.2-2 | Risk Trade-Space Analysis for Safe Human Expeditions to Mars
+CONTEXT DOCS: [1] 20250006168 pp.7-7; [2] 20250006168 pp.9-9; [3] 20210009779 pp.6-7; [4] 20230001974 pp.2-2
+
+=== Q005 [broad] declined=False expected_decline=False context_has_gold=True gate_sim=0.8986 generate=329.62s
+Q:   How can in-situ resource utilization (ISRU) support a human Mars mission?
+REF: Mars atmosphere can be processed into propellant and consumables: CO2 is acquired from the atmosphere, a Sabatier reactor produces methane and water, and water electrolysis supplies oxygen. The methane is liquefied and stored in the ascent vehicle propellant tank, and the oxygen is liquefied for use as propellant or for ECLSS consumables. A solid oxide electrolysis system can produce oxygen only, directly from Mars atmosphere, for ECLSS and/or ascent propellant.
+ANS: According to the passages, ISRU can support a human Mars mission in several ways:
+
+* Reduce mission mass, cost, and risk [2]
+* Enhance or enable missions not possible without ISRU [2]
+* Provide propellants, fuel cell reactants, and life support consumables [2]
+* Use in situ resources to make propellants, fuel cell reactants, and life support consumables [1]
+* Extract oxygen from the Martian atmosphere for use as a propellant or for life support systems [3]
+* Extract water from the Martian regolith for use in life support systems or for electrolysis to produce hydrogen and oxygen [3]
+
+ISRU can also be used to produce feedstock for additive manufacturing, construction, and agriculture [1].
+CITED:
+  [1] 20205006930 pp.1-3 | In-Situ Resource Utilization Options for the Moon and Mars
+  [2] 20150003489 pp.1-1 | Mars Soil-Based Resource Processing and Planetary Protection
+  [3] 20000012695 pp.99-99 | Workshop on Mars 2001: Integrated Science in Preparation for Sample Re
+CONTEXT DOCS: [1] 20205006930 pp.1-3; [2] 20150003489 pp.1-1; [3] 20000012695 pp.99-99; [4] 19950006409 pp.4-4
+
+=== Q007 [broad] declined=True expected_decline=False context_has_gold=True gate_sim=0.8226 generate=79.69s
+Q:   Why does NASA's Mars reference architecture prefer nuclear thermal propulsion over chemical propulsion?
+REF: The Design Reference Architecture 5.0 team assessed both and concluded the nuclear thermal rocket was the preferred transportation technology for both crew and cargo vehicles, with chemical propulsion and aerocapture kept as an option. The NTR offers high thrust and a specific impulse of about 875 to 950 s, roughly twice that of today's LOX/LH2 chemical engines, and was demonstrated in 20 ground tests in the Rover/NERVA programs.
+ANS: I can't answer that from the NASA reports in this collection.
+CITED:
+CONTEXT DOCS: [1] 20230012662 pp.1-1; [2] 20180006394 pp.1-1; [3] 20180006394 pp.2-2; [4] 20260001140 pp.3-3
+
+=== Q008 [broad] declined=False expected_decline=False context_has_gold=True gate_sim=0.8265 generate=44.75s
+Q:   How do radiation risks differ between the transit to Mars and the Martian surface, and what protection is relevant?
+REF: Deep space transit, outside Earth's magnetosphere, is dominated by galactic cosmic rays, which are of greatest concern, with a dose-equivalent rate about 2 to 3 times that on the ISS. On the Mars surface the atmosphere and the planet provide some shielding and the dose-equivalent rate is similar to the ISS. Storm shelters are assumed to protect against solar particle events. For comparison, ISS crews accumulate about 0.2 to 0.5 mSv per day.
+ANS: According to [1], radiation exposure on a human Mars mission will come from the continuous bombardment of GCR, the possibility of SPEs, and potentially from nuclear propulsion. The Martian surface provides protection from half of the free space radiation environment from below, while the CO2 atmosphere provides additional protection from above.
+
+During transit to Mars, the radiation environment is dominated by GCR, with a dose rate of 1.84 mSv/day measured by the MSL-RAD on the Curiosity rover [4]. On the Martian surface, the dose rate is lower, at 0.7 mSv/day [4].
+
+The Martian atmosphere provides 16 g/cm2 of CO2 protection in the straight-up direction, increasing to over 50 g/cm2 at large zenith angles [1]. Natural geological structures may be used as radiation shelters against intense SPE and to limit exposure to continuous GCR [4].
+
+It's worth noting that the radiation risks during transit and on the surface are different due to the varying levels of GCR and SPE exposure [2].
+CITED:
+  [1] SP-2009-566-ADD pp.88-88 | Human Exploration of Mars Design Reference Architecture 5.0, Addendum 
+  [2] 20000012695 pp.126-126 | Workshop on Mars 2001: Integrated Science in Preparation for Sample Re
+  [4] 20250004252 pp.4-4 | Health Impacts of Radiation in Space and Countermeasures
+CONTEXT DOCS: [1] SP-2009-566-ADD pp.88-88; [2] 20000012695 pp.126-126; [3] 20205008238 pp.2-2; [4] 20250004252 pp.4-4
+
+=== Q010 [out_of_scope] declined=True expected_decline=True context_has_gold=None gate_sim=0.4824 generate=77.44s
+Q:   What is the population of Sri Lanka?
+REF: I can't answer that from the NASA reports in this collection.
+ANS: I can't answer that from the NASA reports in this collection.
+CITED:
+CONTEXT DOCS: [1] 19980024372 pp.4-5; [2] 20250006168 pp.5-6; [3] 20210009779 pp.12-13; [4] 20080013522 pp.6-6
+
+=== Q011 [out_of_scope] declined=True expected_decline=True context_has_gold=None gate_sim=0.5544 generate=86.02s
+Q:   How do I write a Python script to scrape a website?
+REF: I can't answer that from the NASA reports in this collection.
+ANS: I can't answer that from the NASA reports in this collection.
+CITED:
+CONTEXT DOCS: [1] 20110007018 pp.2-3; [2] 20140009587 pp.2-3; [3] 19990025822 pp.160-161; [4] 20210009779 pp.2-3
+
+=== Q012 [out_of_scope] declined=True expected_decline=True context_has_gold=None gate_sim=0.6909 generate=93.43s
+Q:   What is the ticket price for a commercial flight to Mars?
+REF: I can't answer that from the NASA reports in this collection.
+ANS: I can't answer that from the NASA reports in this collection.
+CITED:
+CONTEXT DOCS: [1] 19950006409 pp.177-179; [2] 20160002932 pp.1-2; [3] 19950006409 pp.202-204; [4] 20090010571 pp.16-17
+
+=== Q013 [out_of_scope] declined=True expected_decline=True context_has_gold=None gate_sim=0.6855 generate=72.76s
+Q:   How many people currently live on Mars?
+REF: I can't answer that from the NASA reports in this collection.
+ANS: I can't answer that from the NASA reports in this collection.
+CITED:
+CONTEXT DOCS: [1] SP-2009-566-ADD pp.169-169; [2] SP-2009-566 pp.92-92; [3] 19990025822 pp.164-164; [4] SP-2009-566-ADD pp.390-390
+
+=== Q014 [out_of_scope] declined=True expected_decline=True context_has_gold=None gate_sim=0.6135 generate=76.32s
+Q:   Who was the first person to walk on Mars?
+REF: I can't answer that from the NASA reports in this collection.
+ANS: I can't answer that from the NASA reports in this collection.
+CITED:
+CONTEXT DOCS: [1] SP-2009-566 pp.92-92; [2] 19990025822 pp.47-48; [3] SP-2009-566-ADD pp.385-385; [4] SP-2009-566-ADD pp.385-385
+
+=== Q015 [out_of_scope] declined=True expected_decline=True context_has_gold=None gate_sim=0.6845 generate=69.12s
+Q:   How do I apply to become an astronaut at NASA?
+REF: I can't answer that from the NASA reports in this collection.
+ANS: I can't answer that from the NASA reports in this collection.
+CITED:
+CONTEXT DOCS: [1] 20260009776 pp.5-6; [2] 20010056494 pp.11-13; [3] 20220007465 pp.19-19; [4] 20110010859 pp.2-2
+
+=== Q016 [out_of_scope] declined=True expected_decline=True context_has_gold=None gate_sim=0.7535 generate=80.95s
+Q:   What is the current status of SpaceX Starship test flights?
+REF: I can't answer that from the NASA reports in this collection.
+ANS: I can't answer that from the NASA reports in this collection.
+CITED:
+CONTEXT DOCS: [1] 20230013972 pp.18-18; [2] 20220009255 pp.7-9; [3] 20230013972 pp.2-3; [4] 20140009199 pp.22-23
+
+=== Q017 [out_of_scope] declined=True expected_decline=True context_has_gold=None gate_sim=0.7327 generate=71.39s
+Q:   How much does it cost to manufacture a SpaceX Raptor engine?
+REF: I can't answer that from the NASA reports in this collection.
+ANS: I can't answer that from the NASA reports in this collection.
+CITED:
+CONTEXT DOCS: [1] 20230013972 pp.18-18; [2] 19950006409 pp.202-204; [3] 20210024958 pp.3-3; [4] 20220009255 pp.7-9
+
+=== Q018 [out_of_scope] declined=True expected_decline=True context_has_gold=None gate_sim=0.6795 generate=70.75s
+Q:   Which company will win the race to Mars by 2030?
+REF: I can't answer that from the NASA reports in this collection.
+ANS: I can't answer that from the NASA reports in this collection.
+CITED:
+CONTEXT DOCS: [1] SP-2009-566 pp.25-25; [2] SP-2009-566 pp.89-89; [3] SP-2009-566-ADD pp.379-379; [4] 20180000407 pp.1-2
+
+=== Q019 [out_of_scope] declined=True expected_decline=True context_has_gold=None gate_sim=0.4892 generate=67.48s
+Q:   What is the capital city of Australia?
+REF: I can't answer that from the NASA reports in this collection.
+ANS: I can't answer that from the NASA reports in this collection.
+CITED:
+CONTEXT DOCS: [1] 20000012695 pp.124-124; [2] 20000012695 pp.124-124; [3] SP-2009-566-ADD pp.43-43; [4] 19990026739 pp.65-65
+
+=== Q021 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.8529 generate=223.54s
+Q:   What specific impulse does the nuclear thermal rocket (NTR) offer in NASA's Mars Design Reference Architecture 5.0, and how does it compare with chemical engines?
+REF: About 875–950 s, roughly twice the specific impulse of today's LOX/LH2 chemical rocket engines.
+ANS: According to [2], the NTR offers a specific impulse (Isp) of ~875-950 s, which is twice that of today's LO2/LH2 chemical rocket engines.
+CITED:
+  [2] SP-2009-566-ADD pp.214-214 | Human Exploration of Mars Design Reference Architecture 5.0, Addendum 
+CONTEXT DOCS: [1] 20030014643 pp.52-52; [2] SP-2009-566-ADD pp.214-214; [3] 20120003776 pp.1-1; [4] 20030014643 pp.5-5
+
+=== Q023 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.8522 generate=114.24s
+Q:   How does the solid oxide electrolysis system in the Mars atmospheric ISRU plant produce oxygen for ECLSS and ascent propellant?
+REF: Mars atmosphere is taken in through a microchannel adsorption pump and sent to a solid oxide electrolyzer made from stacks of zirconia. The zirconia is heated and the O2 molecules are stripped out and passed to the O2 tank, where the oxygen is liquefied and stored for ECLSS and/or ascent propellant.
+ANS: According to [1], the solid oxide electrolysis system operates by taking Mars atmosphere via a microchannel adsorption pump and sending it to a solid oxide electrolyzer that is made from stacks of Zirconia. The Zirconia is heated and the O2 molecules are stripped out and passed downstream to the O2 tank, where it is liquefied and stored for ECLSS and/or ascent propellant uses.
+
+Additionally, [2] mentions that a portable Mars oxygen production plant using solid oxide electrolysis technology was demonstrated at several conferences and labs around the country in the early 90’s, and that the Mars Oxygen ISRU Experiment (MOXIE) flight experiment is currently manifested on the Mars 2020 rover mission, which will demonstrate the production of oxygen at about 1/200th of full human scale.
+CITED:
+  [1] SP-2009-566-ADD pp.281-281 | Human Exploration of Mars Design Reference Architecture 5.0, Addendum 
+  [2] 20180000407 pp.3-3 | Overview of NASA Technology Development for In-Situ Resource Utilizati
+CONTEXT DOCS: [1] SP-2009-566-ADD pp.281-281; [2] 20180000407 pp.3-3; [3] SP-2009-566-ADD pp.281-283; [4] 20260001140 pp.6-6
+
+=== Q024 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.8518 generate=68.82s
+Q:   What are 'Special Regions' on Mars in the context of contamination control for human exploration?
+REF: Limited areas of Mars in which Earth organisms may be able to propagate. For some targets such as Mars, it may be sufficient to restrict biological contaminants only from these regions rather than the whole planet.
+ANS: According to [2], Special Regions on Mars are defined as locations where water is available at a temperature that could support life. These regions have a "water activity" of 0.5 or greater and a temperature of –25°C or warmer. This definition is based on the Planetary Protection Subcommittee's recommendations to NASA.
+CITED:
+  [2] SP-2009-566-ADD pp.149-149 | Human Exploration of Mars Design Reference Architecture 5.0, Addendum 
+CONTEXT DOCS: [1] SP-2009-566-ADD pp.149-150; [2] SP-2009-566-ADD pp.149-149; [3] 20090012109 pp.26-28; [4] SP-2009-566-ADD pp.149-149
+
+=== Q025 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.8093 generate=75.14s
+Q:   What range of time away from Earth is considered probable for exploration missions when designing spacesuits for interplanetary contingency EVA?
+REF: Anywhere from 3 months to 10 years, which must be factored into suit design, fabrication and reliability engineering.
+ANS: According to passage [1], the probable mission duration (time away from Earth) will be anywhere from 3 months to 10 years, and this time away needs to be factored into the suit design, fabrication, and reliability engineering.
+CITED:
+  [1] 20140003958 pp.6-6 | Exploration Space Suit Architecture and Destination Environmental-Base
+CONTEXT DOCS: [1] 20140003958 pp.6-6; [2] SP-2009-566-ADD pp.66-66; [3] 20140003958 pp.3-3; [4] SP-2009-566 pp.63-63
+
+=== Q027 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.8595 generate=91.88s
+Q:   What is the purpose of a supersonic inflatable aerodynamic decelerator (IAD) when landing large spacecraft on Mars?
+REF: It is deployed at high supersonic speed to generate extra drag, rapidly decelerating the aeroshell to subsonic speeds to assist descent and landing of large robotic spacecraft.
+ANS: According to [1], the purpose of a supersonic inflatable aerodynamic decelerator (IAD) is to assist in the descent and landing of large robotic spacecraft on Mars by generating additional drag and rapidly decelerating the spacecraft to subsonic speeds.
+CITED:
+  [1] 20090020432 pp.2-2 | Test Plan for the Technology Maturation of Supersonic Inflatable Aerod
+CONTEXT DOCS: [1] 20090020432 pp.2-2; [2] 20090020432 pp.1-1; [3] 20250011098 pp.1-1; [4] 20110007018 pp.47-47
+
+=== Q028 [single_fact] declined=False expected_decline=False context_has_gold=False gate_sim=0.8242 generate=64.91s
+Q:   In the HIAD-based Mars lander concept, how long must the lander maintain power in orbit after separation and aerocapture?
+REF: Up to one year.
+ANS: According to passage [1], the lander must maintain power in orbit for up to one year.
+CITED:
+  [1] 20190033960 pp.9-9 | Human Mars Entry, Descent and Landing Architecture Study: Deployable D
+CONTEXT DOCS: [1] 20190033960 pp.9-9; [2] 20190033960 pp.9-9; [3] 20160006315 pp.18-18; [4] 20190033960 pp.7-7
+
+=== Q029 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.8616 generate=90.51s
+Q:   In supersonic retropropulsion studies for Mars EDL, what plume and freestream gases are projected for full-scale applications, and why does this matter for wind-tunnel scaling?
+REF: The exhaust plume is expected to be products of liquid oxygen/methane combustion and the freestream the mostly CO2 Martian atmosphere. Most available wind-tunnel data is air-on-air, so differences in gas properties add uncertainty when scaling plume interference to Mars EDL.
+ANS: According to [1], for Mars EDL applications, the exhaust plume will be the products of liquid oxygen/methane (O2 / CH4) combustion, and the freestream will have properties of the predominantly carbon dioxide (CO2) Martian atmosphere. This matters for wind-tunnel scaling because the gas properties differences between the interference in the objective full-scale situation and the interference simulated in the wind tunnel are a part of the uncertainties in scaling [1].
+CITED:
+  [1] 20200002590 pp.12-12 | Scaling and Similitude in Single Nozzle Supersonic Retropropulsion Aer
+CONTEXT DOCS: [1] 20200002590 pp.12-12; [2] 20200002590 pp.1-1; [3] 20200002590 pp.13-13; [4] 20200002590 pp.3-3
+
+=== Q031 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.7668 generate=71.35s
+Q:   How many hours of lunar exploration EVA time were evaluated in scenarios for NASA's Constellation Program architecture team?
+REF: As many as 30,000 hours, compared with fewer than 20 lunar surface EVAs in the whole Apollo Program.
+ANS: According to passage [1], scenarios evaluated during NASA Constellation Program’s Architecture Team for lunar exploration included as many as 30,000 hours of lunar exploration EVA time.
+CITED:
+  [1] 20220004017 pp.40-40 | Evidence Report: Risk of Injury and Compromised Performance due to EVA
+CONTEXT DOCS: [1] 20220004017 pp.40-40; [2] SP-2009-566 pp.15-15; [3] 20120008749 pp.1-1; [4] 20140003958 pp.1-1
+
+=== Q032 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.7731 generate=143.13s
+Q:   Which measurement technologies does the rHEALTH ONE handheld analyzer use?
+REF: Flow cytometry and sheath-based hydrodynamic focusing.
+ANS: The rHEALTH ONE handheld analyzer uses flow cytometry and sheath-based hydrodynamic focusing methodologies. [1]
+CITED:
+  [1] 20240004905 pp.2-2 | ISS Technology Demonstrations for Future Spaceflight Medical Systems
+CONTEXT DOCS: [1] 20240004905 pp.2-2; [2] 20230008504 pp.10-10; [3] 20230008504 pp.7-7; [4] 19990025822 pp.129-132
+
+=== Q033 [single_fact] declined=True expected_decline=False context_has_gold=True gate_sim=0.7961 generate=79.64s
+Q:   What are the 'keep out zones' in the Variable Vector Countermeasure Suit (V2Suit) concept?
+REF: Spatial regions that could cause harm to the person or equipment if encroached by a body limb; with knowledge of the environment and the planned task, the CMGs could be commanded to enforce them.
+ANS: I can't answer that from the NASA reports in this collection.
+CITED:
+CONTEXT DOCS: [1] 20190001169 pp.121-122; [2] 20190001169 pp.121-121; [3] 20190001169 pp.9-9; [4] 20190001169 pp.1-1
+
+=== Q034 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.835 generate=66.66s
+Q:   What are the initial design goals for orientation knowledge and linear-velocity sensing in the V2Suit's motion tracking?
+REF: Knowledge of each module's orientation within 5 degrees of truth, and the ability to sense linear velocities of at least 2 cm/s.
+ANS: According to the passages, the initial design goals for the V2Suit's motion tracking are:
+
+* To maintain knowledge of each module's orientation within 5 degrees of truth [1]
+* To sense linear velocities of at least 2 cm/s [1]
+CITED:
+  [1] 20190001169 pp.100-100 | Variable Vector Countermeasure Suit (V2Suit) for Space Habitation and 
+CONTEXT DOCS: [1] 20190001169 pp.100-100; [2] 20190001169 pp.102-102; [3] 20190001169 pp.31-32; [4] 20190001169 pp.30-30
+
+=== Q035 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.7662 generate=95.09s
+Q:   What atmosphere is the ISS set to, and why are EVA suits kept near 100% oxygen?
+REF: The ISS is set to a typical sea-level atmosphere of 14.7 psia and 21% oxygen. EVA suits are kept at a low operating pressure to ensure maximum mobility, which is like increasing altitude, so the suit environment is kept as close to 100% O2 as possible to combat hypoxia and decompression sickness; a 10-minute purge removes the ambient ISS gas during suit donning.
+ANS: According to [1], the ISS is set to a typical sea level atmosphere of 14.7 psia and 21% O2. EVA suits are kept near 100% O2 to combat hypoxia and decompression sickness (DCS), and to ensure maximum mobility. The suit environment is kept as close to 100% O2 as possible with some N2 remaining, even after a 10-min purge with 100% O2, to remove the ambient ISS gas present in the suit during the suit donning process.
+CITED:
+  [1] 20220004017 pp.46-46 | Evidence Report: Risk of Injury and Compromised Performance due to EVA
+CONTEXT DOCS: [1] 20220004017 pp.46-46; [2] 20220004017 pp.5-5; [3] 20010056494 pp.81-82; [4] 20220004017 pp.47-47
+
+=== Q037 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.8109 generate=86.53s
+Q:   What reaction efficiency does the high-efficiency Sabatier reactor reach in the Mars propellant-production plant demonstration?
+REF: Above 98 percent routinely, and nearly 100 percent effective efficiency when a hydrogen recovery pump scavenges residual hydrogen from the exhaust.
+ANS: According to passage [3], the high-efficiency Sabatier reactor achieves reaction efficiencies higher than 98 percent.
+CITED:
+  [3] 19970026756 pp.42-42 | In Situ Resource Utilization (ISRU) Technical Interchange Meeting
+CONTEXT DOCS: [1] 19970026756 pp.41-42; [2] 19950006409 pp.23-24; [3] 19970026756 pp.42-42; [4] 19950006409 pp.45-48
+
+=== Q039 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.8273 generate=244.5s
+Q:   At what temperature does the reverse water gas shift (RWGS) reaction proceed rapidly with an iron-chrome catalyst, and what limits it at that temperature?
+REF: It proceeds rapidly at 400°C or greater, but at 400°C the equilibrium constant is only about 0.1 (and remains of order unity even at much higher temperatures), so driving the reaction to completion is a significant problem.
+ANS: The RWGS reaction proceeds rapidly with an iron-chrome catalyst at temperatures of 400°C or greater [1]. However, at 400°C, the equilibrium constant Kp driving the reaction to the right is only about 0.1, and even at much higher temperatures Kp remains of order unity [1]. This means that there is a significant problem in driving the RWGS reaction to completion at this temperature.
+CITED:
+  [1] 19970026756 pp.30-30 | In Situ Resource Utilization (ISRU) Technical Interchange Meeting
+CONTEXT DOCS: [1] 19970026756 pp.30-30; [2] 19950006409 pp.219-220; [3] 19950006409 pp.223-224; [4] 19950006409 pp.220-221
+
+=== Q040 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.8359 generate=96.06s
+Q:   In the Mars Molniya orbit architecture, what is the liftoff weight of the MDAV/SSRL, and how does it compare with the Hercules design?
+REF: About 147 t including propellants and lander, compared with 94 t for the Hercules MDAV/SSRL. This is feasible but larger than existing concepts.
+ANS: According to [1], the liftoff weight of the MDAV/SSRL is 147 t, which is feasible but larger than existing concepts. In comparison, the Hercules study MDAV/SSRL propellant mass fraction (PMF) achieved ~79% with an assumed heat shield mass fraction of 10%, resulting in a launch stage wet mass of 95 t for Hercules [2].
+CITED:
+  [1] 20170002795 pp.78-79 | Mars Molniya Orbit Atmospheric Resource Mining
+  [2] 20170002795 pp.77-78 | Mars Molniya Orbit Atmospheric Resource Mining
+CONTEXT DOCS: [1] 20170002795 pp.78-79; [2] 20170002795 pp.77-78; [3] 20170002795 pp.79-80; [4] 20170002795 pp.29-29
+
+=== Q041 [single_fact] declined=False expected_decline=False context_has_gold=False gate_sim=0.7761 generate=119.32s
+Q:   What development timeline is assumed between preliminary design review (PDR) and launch for Phobos and Mars human mission hardware?
+REF: Six years from PDR to hardware delivery to KSC for Phobos and Mars human mission elements (three years for robotic missions), plus one year between delivery at KSC and launch.
+ANS: According to [1], the development timeline for the Mars EDL system architecture is on the critical path, and it appears that there is just enough time to complete the advance development work leading to the initiation of the flight system design qualification efforts that would be required in the early 2020s to achieve an operational human-rated system for launch in the early 2030 decade.
+
+For Phobos, [2] mentions that a robotic precursor mission to Phobos and Deimos is under consideration for a launch time in the 2020s, but it does not provide a specific development timeline between PDR and launch.
+
+[3] provides a more detailed timeline for the Mars human mission hardware, but it does not specifically address the development timeline for Phobos hardware. However, it does mention that the first human landing is planned for launch in 2033, and the full-scale flight tests are planned for 2035.
+
+It's worth noting that the development timelines for Phobos and Mars human mission hardware are not explicitly stated in the provided passages, and the information is mostly related to the Mars mission.
+CITED:
+  [1] SP-2009-566-ADD pp.330-331 | Human Exploration of Mars Design Reference Architecture 5.0, Addendum 
+  [2] 20170009183 pp.10-10 | Human and Robotic Exploration Missions to Phobos Prior to Crewed Mars 
+  [3] SP-2009-566-ADD pp.331-331 | Human Exploration of Mars Design Reference Architecture 5.0, Addendum 
+CONTEXT DOCS: [1] SP-2009-566-ADD pp.330-331; [2] 20170009183 pp.10-10; [3] SP-2009-566-ADD pp.331-331; [4] 20170009183 pp.2-2
+
+=== Q043 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.7715 generate=86.7s
+Q:   What oxygen pressure does the notional Mars TH ECLS concept provide so that EVA suits can be recharged?
+REF: High-pressure oxygen above 3,600 psi.
+ANS: According to [1], the notional Mars TH ECLS concept provides high pressure O2 (> 3,600 psi) to allow for EVA suit recharge.
+CITED:
+  [1] 20230009095 pp.11-13 | Environmental Control and Life Support (ECLS) System Options for Mars 
+CONTEXT DOCS: [1] 20230009095 pp.11-13; [2] 20230009095 pp.14-20; [3] 20230009095 pp.1-7; [4] SP-2009-566-ADD pp.130-131
+
+=== Q044 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.8275 generate=73.05s
+Q:   What is the estimated mass of an actual flight Universal Pallet designed for use in multiple exploration habitats?
+REF: About 83 kg, with flight pallets likely fabricated from extruded profiles and machined base and top caps.
+ANS: According to passage [1], the estimated mass of an actual flight Universal Pallet is 83 kg.
+CITED:
+  [1] 20230010384 pp.4-5 | NextSTEP Appendix A Modular ECLSS Effort Lessons Learned
+CONTEXT DOCS: [1] 20230010384 pp.4-5; [2] 20230010384 pp.5-6; [3] 20230010384 pp.4-4; [4] 20230010384 pp.7-8
+
+=== Q046 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.8159 generate=84.62s
+Q:   What total pressure and oxygen concentration are desired in the space habitat to reduce oxygen pre-breathe duration, compared with the ISS?
+REF: A total pressure of 8.2 psia with about 34% oxygen by volume, versus 14.7 psia and 20% oxygen on the ISS. The main concern is material flammability at the higher oxygen concentration.
+ANS: According to [1], to significantly reduce oxygen pre-breathe duration, it is desired to operate the space habitat (SH) at a total pressure of 8.2 psia and a nominal oxygen concentration of 34% by volume, compared to the ISS's nominal Earth environment of 14.7 psia and 20% oxygen concentration by volume.
+CITED:
+  [1] 20220006727 pp.8-8 | Regenerative Life Support Systems for Exploration Habitats: Unique Cap
+CONTEXT DOCS: [1] 20220006727 pp.8-8; [2] 20220006727 pp.2-2; [3] 20220004017 pp.46-46; [4] 20220004017 pp.47-47
+
+=== Q048 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.8018 generate=79.38s
+Q:   What lesson from ISS ECLSS experience applies to test programs that support long human missions such as a flight to Mars?
+REF: Because unanticipated problems will always be likely on a long, complex mission, test programs should yield residual operational hardware on Earth and/or in Earth orbit (ideally both) that can help the crew analyze and respond to ECLSS issues not covered in training, maintenance planning or spares provisioning. ISS experience also suggests regenerative ECLSS needs testing in the actual spaceflight environment.
+ANS: According to the passages, the lesson from ISS ECLSS experience that applies to test programs for long human missions like a flight to Mars is that test programs should yield residual operational hardware on Earth or in earth orbit that can be used to support the mission crew in analyzing and responding to ECLSS issues that were not explicitly addressed in crew training, maintenance planning, and spares provisioning [1]. This is necessary because the probability of unanticipated problems will always be high in a long complex mission like a human flight to Mars [1].
+CITED:
+  [1] 20160014540 pp.11-11 | How Do Lessons Learned on the International Space Station (ISS) Help P
+CONTEXT DOCS: [1] 20160014540 pp.11-11; [2] 20160014540 pp.10-10; [3] 20160014540 pp.12-12; [4] 20160014540 pp.1-1
+
+=== Q049 [single_fact] declined=True expected_decline=False context_has_gold=False gate_sim=0.7785 generate=86.71s
+Q:   What are the overall length and initial mass in low Earth orbit (IMLEO) of the Discovery nuclear thermal Mars vehicle?
+REF: Discovery is about 110.4 m long (not including the MPCV) and has an IMLEO of about 352.9 t.
+ANS: I can't answer that from the NASA reports in this collection.
+CITED:
+CONTEXT DOCS: [1] SP-2009-566-ADD pp.98-98; [2] 20100030602 pp.7-7; [3] 20090010571 pp.26-27; [4] 20140009587 pp.5-6
+
+=== Q050 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.8713 generate=85.35s
+Q:   How much xenon can the nuclear electric propulsion (NEP) module carry itself, and how is additional xenon supplied?
+REF: Only a single xenon tank, about 44 t. Additional xenon is carried in Xenon Interstage elements, each with two large COPV tanks launching almost 85 t as a dockable free flyer. The 2039 mission needs three interstages, two of which are dropped after the spiral to NRHO.
+ANS: According to [1], the NEP Module can carry approximately 44 t of xenon. However, this is not enough for all missions, so additional xenon is carried in the Xenon Interstage elements. Each Xenon Interstage can carry 42.5 t of xenon (not 85 t, as mentioned in [1], since two are dropped after the spiral to NRHO).
+CITED:
+  [1] 20220004673 pp.5-5 | 1.9 MWe Nuclear Electric Propulsion-Chemical Propulsion Piloted Mars O
+CONTEXT DOCS: [1] 20220004673 pp.5-5; [2] 20220004673 pp.5-5; [3] 20220004673 pp.8-8; [4] 20220004673 pp.5-5
+
+=== Q051 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.8046 generate=72.78s
+Q:   Which open source framework developed at NASA Glenn is used for modular and reconfigurable nuclear thermal propulsion vehicle sizing and mission analysis?
+REF: OpenMDAO, a framework for Multidisciplinary Design, Analysis and Optimization problems; it builds on earlier vehicle sizing tools called MOMMA and SIZER.
+ANS: The open source framework used for modular and reconfigurable nuclear thermal propulsion vehicle sizing and mission analysis is OpenMDAO [1].
+CITED:
+  [1] 20140011271 pp.1-1 | Integrated System Modeling for Nuclear Thermal Propulsion (NTP)
+CONTEXT DOCS: [1] 20140011271 pp.1-1; [2] 20140011271 pp.14-15; [3] 20160014801 pp.3-5; [4] 20120003776 pp.1-1
+
+=== Q052 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.8826 generate=102.72s
+Q:   For the 2039 Mars opposition mission, what are the dry mass and total mass of the ammonia nuclear thermal propulsion (A-NTP) vehicle, and how does it compare with hydrogen NTP?
+REF: Dry mass 124 mton and total vehicle mass 1,360 mton (1,206 mton of propellant). Total mass is more than double the equivalent hydrogen NTP case, but the dry mass is less than for H-NTP because the much denser propellant needs far fewer tank stages.
+ANS: According to Table 8 in [1], the total dry mass of the ammonia A-NTP vehicle for the 2039 Mars opposition mission is 124 mton. The total vehicle mass is 1360 mton. 
+
+In comparison, the passage [1] states that the dry mass of the ammonia vehicle is actually less than that needed for H-NTP due to the much higher density of the propellant resulting in far fewer tank stages. However, it does not provide specific values for the H-NTP vehicle.
+CITED:
+  [1] 20230013241 pp.10-11 | Parametric Modeling of NTP Engine Performance for a Crewed Mars Missio
+CONTEXT DOCS: [1] 20230013241 pp.10-11; [2] 20190032556 pp.12-15; [3] 20230013241 pp.1-1; [4] 20230013241 pp.2-2
+
+=== Q053 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.7746 generate=95.0s
+Q:   What safety hazards were identified for metal hydrides as a radiation shielding concept?
+REF: They are flammable and react with water and water vapor.
+ANS: According to the passages:
+
+* Flammable [3]
+* React with water, water vapor [1]
+* React with air and moisture, though at different rates [4]
+* Hydride reaction with water may release H2, which can be used as a fuel, but also poses a hazard if inside the living compartment [4]
+
+These hazards are mentioned in the context of metal hydrides as a radiation shielding concept.
+CITED:
+  [1] 20050180620 pp.67-68 | Revolutionary Concepts of Radiation Shielding for Human Exploration of
+  [3] 20050180620 pp.66-67 | Revolutionary Concepts of Radiation Shielding for Human Exploration of
+  [4] 20050180620 pp.48-48 | Revolutionary Concepts of Radiation Shielding for Human Exploration of
+CONTEXT DOCS: [1] 20050180620 pp.67-68; [2] 20050180620 pp.24-25; [3] 20050180620 pp.66-67; [4] 20050180620 pp.48-48
+
+=== Q054 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.7897 generate=79.02s
+Q:   What shares of radiation exposure on the ISS come from protons and from galactic cosmic rays, and what dominates in deep space transit?
+REF: ISS exposure is about 50% protons and 50% galactic cosmic rays; deep space transit would be dominated by galactic cosmic rays, assuming shielding for solar particle events.
+ANS: According to [1], on the ISS, radiation exposure is made up of about 50% protons and 50% galactic cosmic rays (GCR). In deep space transit, GCR would dominate, assuming shielding for solar particle events [10].
+CITED:
+  [1] 20205008238 pp.2-2 | Preparing for Human Missions to Mars:  The role of ISS and Artemis as 
+  [10] INVALID: only 4 passages were given
+CONTEXT DOCS: [1] 20205008238 pp.2-2; [2] 20000012695 pp.31-31; [3] 20070032045 pp.4-6; [4] 20260001140 pp.7-7
+
+=== Q055 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.8024 generate=62.24s
+Q:   In the proposal to shield a Mars-bound crew with orbital debris, below what orbital altitude is debris removed by atmospheric drag?
+REF: Debris below an altitude of roughly 400–500 km is cleared by atmospheric drag; above this regime it stays indefinitely unless deorbited by a propulsion system.
+ANS: According to passage [1], debris with an orbital altitude less than 400-500 kilometers is cleaned out by the process of energy reduction by atmospheric drag.
+CITED:
+  [1] 20050180620 pp.43-43 | Revolutionary Concepts of Radiation Shielding for Human Exploration of
+CONTEXT DOCS: [1] 20050180620 pp.43-43; [2] 20050180620 pp.44-45; [3] 20050180620 pp.45-45; [4] 20050180620 pp.44-44
+
+=== Q056 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.8041 generate=82.15s
+Q:   What did meeting participants suggest for testing a Martian surface diet with ISS crew, and which approach did the panel consider more feasible?
+REF: They suggested giving some ISS crewmembers a Martian surface diet for 30 days, either as a standalone study or as part of a broader Mars surface analog study after an orbital ISS mission. The panel judged a 30-day food test in orbit more feasible, because enrolling crewmembers for long studies after they return is technically challenging and a post-landing study would be quite difficult to design and complete.
+ANS: According to the passages, the meeting participants suggested providing some ISS crewmembers with a Martian surface diet for 30 days, either as a standalone study or as part of a broader Mars surface analog study after an orbital ISS mission [1]. However, the panel acknowledged that a 30-day food test in orbit would be more feasible due to the technical challenges of enrolling crewmembers for long studies after they return from the ISS [1].
+CITED:
+  [1] 20220012971 pp.5-5 | Enabling Innovative Research on the International Space Station to Sol
+CONTEXT DOCS: [1] 20220012971 pp.5-5; [2] 20220012971 pp.4-4; [3] 20220012971 pp.5-5; [4] 20220012971 pp.5-5
+
+=== Q057 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.8211 generate=84.05s
+Q:   What are the dimensions and control mass of the Common Habitat concept studied for Moon and Mars landers?
+REF: 8.4 m in diameter and 15.6 m long, with a control mass of 90 metric tons.
+ANS: According to passage [1], the Common Habitat has the following dimensions and control mass:
+
+* Diameter: 8.4 meters
+* Length: 15.6 meters
+* Control mass: 90 metric tons
+CITED:
+  [1] 20230013972 pp.2-2 | A Crew and Logistics Lander for the Common Habitat Architecture
+CONTEXT DOCS: [1] 20230013972 pp.2-2; [2] 20210021308 pp.1-1; [3] SP-2009-566-ADD pp.277-279; [4] 20160006311 pp.4-4
+
+=== Q058 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.8518 generate=85.31s
+Q:   What capabilities must be developed to field any human Mars mission?
+REF: At least five: crew and cargo space access to space, long-duration beyond-Earth crew support, long-duration in-space transportation, destination access, and destination systems. Only the first three are needed for initial missions to Mars orbit, Phobos and Deimos.
+ANS: According to the passages, the following capabilities must be developed to field any human Mars mission:
+
+1. Crew and cargo space access to space [1]
+2. Long duration beyond Earth crew support [1]
+3. Long duration in-space transportation [1]
+4. Destination access [1]
+5. Destination systems [1]
+
+These capabilities are mentioned in passage [1] as the minimum required for a human Mars mission.
+CITED:
+  [1] 20150009466 pp.2-2 | Mars Conjunction Crewed Missions With a Reusable Hybrid Architecture
+CONTEXT DOCS: [1] 20150009466 pp.2-2; [2] 20150009466 pp.1-2; [3] 20010056494 pp.22-23; [4] SP-2009-566-ADD pp.55-55
+
+=== Q059 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.8213 generate=76.73s
+Q:   In the hybrid Mars architecture study, what maximum inert spaceship mass in LDRO prior to Earth departure was initially assumed, and how did the assumed mass change by the end of the study?
+REF: Initially 65 tons in LDRO, with 75 tons launched to an elliptical orbit by an SLS 2 and 10 tons of xenon used to spiral to LDRO. By the end of the study the assumed SLS 2 launch mass was only 63 tons, with 55 tons arriving in LDRO.
+ANS: According to the passages:
+
+Initially, the maximum inert spaceship mass in LDRO prior to Earth departure was assumed to be 65 tons [1]. By the end of the study, this assumed mass decreased to 55 tons [1].
+CITED:
+  [1] 20150009466 pp.8-8 | Mars Conjunction Crewed Missions With a Reusable Hybrid Architecture
+CONTEXT DOCS: [1] 20150009466 pp.8-8; [2] 20150009466 pp.9-9; [3] 20150009466 pp.9-10; [4] 20150009466 pp.5-5
+
+=== Q060 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.7345 generate=85.08s
+Q:   What fraction of the weight of lunar rocks and soils is chemically bound oxygen?
+REF: About 45%.
+ANS: According to [1], 45% of the weight of lunar rocks and soils is chemically bound oxygen.
+CITED:
+  [1] 19990026739 pp.29-29 | Workshop on Using In Situ Resources for Construction of Planetary Outp
+CONTEXT DOCS: [1] 19990026739 pp.29-29; [2] 20000012695 pp.32-32; [3] 19990026739 pp.10-10; [4] 20000012695 pp.50-50
+
+=== Q061 [single_fact] declined=False expected_decline=False context_has_gold=True gate_sim=0.7005 generate=76.4s
+Q:   What example is given of architectural synergism that could achieve long-range materials and energy self-sufficiency beyond Earth?
+REF: A solar electric propulsion (SEP) cargo vessel that converts into a solar power satellite on reaching Mars orbit. The SEP might eventually be built from lunar materials, reducing transportation costs by an order of magnitude.
+ANS: According to [1], an example of architectural synergism that could achieve long-range materials and energy self-sufficiency beyond Earth is a Solar Electric Propulsion (SEP) cargo vessel that converts to a Solar Power Satellite (SPS) on reaching Mars orbit.
+CITED:
+  [1] 19990026739 pp.14-15 | Workshop on Using In Situ Resources for Construction of Planetary Outp
+CONTEXT DOCS: [1] 19990026739 pp.14-15; [2] 19990026739 pp.14-14; [3] 20120012929 pp.1-1; [4] 19970026756 pp.17-17
+

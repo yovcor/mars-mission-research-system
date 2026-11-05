@@ -1,0 +1,47 @@
+{
+ "n_answerable": 10,
+ "n_out_of_scope": 2,
+ "refusal_rate_on_out_of_scope (higher=better)": 1.0,
+ "false_refusal_rate_on_answerable (lower=better)": 0.0,
+ "answered_with_valid_citation": 1.0,
+ "answered_with_invalid_citation": 0.0,
+ "gold_citation_precision (mean)": 0.833,
+ "context_has_gold": 0.9,
+ "generate_s_median": 105.5,
+ "generate_s_max": 138.47,
+ "answers_reused_from_earlier_run": 0,
+ "false_refusal [broad]": 0.0,
+ "false_refusal [single_fact]": 0.0,
+ "with_gate": [
+  {
+   "gate": 0.65,
+   "out_of_scope_refused": 1.0,
+   "answerable_refused": 0.0
+  },
+  {
+   "gate": 0.7,
+   "out_of_scope_refused": 1.0,
+   "answerable_refused": 0.0
+  },
+  {
+   "gate": 0.72,
+   "out_of_scope_refused": 1.0,
+   "answerable_refused": 0.0
+  },
+  {
+   "gate": 0.75,
+   "out_of_scope_refused": 1.0,
+   "answerable_refused": 0.0
+  }
+ ],
+ "config": {
+  "tag": "rerank_gate_test",
+  "retriever": "hybrid_rerank",
+  "k": 4,
+  "provider": "ollama",
+  "llm_model": "llama3.1:8b",
+  "min_sim": 0.7,
+  "split": "test",
+  "n_done": 12
+ }
+}

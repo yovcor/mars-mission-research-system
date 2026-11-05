@@ -1,0 +1,10 @@
+{
+ "n_judged": 39,
+ "correctness_mean_0_to_2": 1.46,
+ "share_fully_correct (score 2)": 0.538,
+ "share_at_least_partly_correct (score >=1)": 0.923,
+ "faithfulness_mean": 0.971,
+ "answers_with_an_unsupported_claim": 0.128,
+ "unreadable_correctness_judgements": 0,
+ "unreadable_faithfulness_judgements": 2
+}
