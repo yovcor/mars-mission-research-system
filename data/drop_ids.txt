@@ -37,4 +37,5 @@
 20210021469
 # very long, low value
 20000020485
-20070025041
+2007002504120050215300  # 2004 NASA Faculty Fellowship Program compilation
+20050215300  # 2004 NASA Faculty Fellowship Program compilation
