@@ -3,3 +3,6 @@ tqdm
 pandas
 pymupdf
 python-dotenv
+fastapi
+uvicorn[standard]
+streamlit
