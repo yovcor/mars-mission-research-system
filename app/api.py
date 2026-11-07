@@ -82,3 +82,16 @@ def ask(request: AskRequest) -> dict[str, Any]:
         "gate_similarity": result["gate_sim"],
         "latency_seconds": result["latency"],
     }
+
+
+# Serve the frontend after defining API routes so /ask and /health stay available.
+from pathlib import Path
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
+
+FRONTEND_DIR = Path(__file__).resolve().parent / "frontend"
+app.mount("/assets", StaticFiles(directory=FRONTEND_DIR), name="frontend-assets")
+
+@app.get("/", include_in_schema=False)
+def frontend():
+    return FileResponse(FRONTEND_DIR / "index.html")
