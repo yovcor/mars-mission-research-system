@@ -76,17 +76,6 @@ Hybrid search is the big win (+12 points at top 5). The re-ranker mostly sharpen
 With a local 8B model as judge on the re-ranked run: mean correctness 1.46 out of 2 (54% fully correct, 92% at least partly correct), faithfulness 0.97, and 13% of answers contained at least one unsupported claim. **Caveat:** the judge is the same model that wrote the answers, so it leans generous. 
 
 
-## Examples
-
-**Worked** *(pick 3 from `data/eval/results/answers_rerank_llama.txt`; the judge scored these fully correct and fully faithful: Q028, Q037, Q050, Q057, Q058)*
-
-> Question, answer, and the cited report and page for each, plus one line on why it worked.
-
-**Failed or struggled** *(pick 3)*
-- **Broad question on dense retrieval alone:** "Why is sending humans to Mars so difficult?" Dense search returned passages with similarity only 0.72 to 0.74, and two of five were public-outreach sections, not technical challenges. The answer padded a thin result with speculation. *[Re-run it with the final pipeline and paste the new answer.]*
-- **Wrongly declined:** Q033 ("keep out zones" in the V2Suit concept) was declined in both configurations, and Q021 (NTR specific impulse) only after re-ranking. *[Open the CONTEXT DOCS line for each in `answers_rerank_llama.txt` and write what went wrong: right passage missing, or model overcautious.]*
-- **Near-miss questions:** "Current status of SpaceX Starship test flights?" scored 0.754 similarity because one report discusses Starship as a lander. The gate can't catch it; the LLM's refusal does.
-
 ## What I learned
 
 - **Gold labels lie when facts repeat.** The same figure appears in several reports, so my first scores undercounted correct retrieval. I read the misses and added valid documents.
@@ -114,8 +103,6 @@ python src/retrieval/build_index.py --chunks data/processed/chunks_400.jsonl
 ```
 
 Indexing takes about 17 minutes on CPU.
-
-*(Your existing "FastAPI and Streamlit" section goes here, unchanged.)*
 
 Evaluation:
 
