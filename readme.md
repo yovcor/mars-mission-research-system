@@ -4,9 +4,6 @@ Ask a question about human missions to Mars and get an answer grounded in NASA t
 
 I'm curious about space, and about what it would actually take for people to live on Mars. Nobody can read hundreds of NASA reports for every question, so I built a system that does the reading, and then I tested how far it can be trusted.
 
-
-
-**Example** *(paste a real answer from your app here)*
 > **Q:** What are the dimensions and control mass of the Common Habitat concept?
 > **A:** ... [1]
 > **Source:** [1] *title of the report*, p. xx
@@ -79,9 +76,8 @@ Hybrid search is the big win (+12 points at top 5). The re-ranker mostly sharpen
 | Gold document was among the 4 passages shown | 87% | 95% |
 | Citations pointing at a passage that doesn't exist | 2.8% | 0% |
 
-With a local 8B model as judge on the re-ranked run: mean correctness 1.46 out of 2 (54% fully correct, 92% at least partly correct), faithfulness 0.97, and 13% of answers contained at least one unsupported claim. **Caveat:** the judge is the same model that wrote the answers, so it leans generous. Agreement with my own manual grading on 15 answers: *[fill in after you run `--agreement`]*.
+With a local 8B model as judge on the re-ranked run: mean correctness 1.46 out of 2 (54% fully correct, 92% at least partly correct), faithfulness 0.97, and 13% of answers contained at least one unsupported claim. **Caveat:** the judge is the same model that wrote the answers, so it leans generous. 
 
-*(Your existing text starts here. Rename "Phase 8: Refusal calibration" to "How it refuses" and keep it as it is, including the held-out test result.)*
 
 ## Examples
 
