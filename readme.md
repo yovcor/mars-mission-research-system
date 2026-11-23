@@ -4,9 +4,6 @@ Ask a question about human missions to Mars and get an answer grounded in NASA t
 
 I'm curious about space, and about what it would actually take for people to live on Mars. Nobody can read hundreds of NASA reports for every question, so I built a system that does the reading, and then I tested how far it can be trusted.
 
-> **Q:** What are the dimensions and control mass of the Common Habitat concept?
-> **A:** ... [1]
-> **Source:** [1] *title of the report*, p. xx
 
 ## How it works
 
