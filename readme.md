@@ -129,3 +129,7 @@ tests/        unit tests
 ## Credits
 
 All source documents are NASA technical reports from the NASA Technical Reports Server (ntrs.nasa.gov). This repo stores the list of reports, not the PDFs.
+
+
+How to run : python -m uvicorn app.api:app --host 127.0.0.1 --port 8000 --reload
+open - http://127.0.0.1:8000/.
